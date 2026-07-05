@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "571751344462",
+    "project_id": "note-management-app-874a4",
+    "storage_bucket": "note-management-app-874a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571751344462:android:65f7200ef6afc3c594961f",
+        "android_client_info": {
+          "package_name": "com.example.notes_management_app_cloud_firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfFjKIimi9LGrpj7n2jbyAEoLtiQmnFpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
